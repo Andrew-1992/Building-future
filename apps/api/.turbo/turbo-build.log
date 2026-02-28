@@ -1,0 +1,18 @@
+npm verbose cli C:\Program Files\nodejs\node.exe C:\Users\manif\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+npm info using npm@11.10.1
+npm info using node@v25.6.1
+npm info config found workspace root at C:\Projects\building-future-construction
+npm verbose title npm run build
+npm verbose argv "run" "build"
+npm verbose logfile logs-max:10 dir:C:\Users\manif\AppData\Local\npm-cache\_logs\2026-02-28T10_28_04_616Z-
+npm verbose logfile C:\Users\manif\AppData\Local\npm-cache\_logs\2026-02-28T10_28_04_616Z-debug-0.log
+
+> @bfc/api@1.0.0 build
+> tsc
+
+npm verbose cwd C:\Projects\building-future-construction\apps\api
+npm verbose os Windows_NT 10.0.26100
+npm verbose node v25.6.1
+npm verbose npm  v11.10.1
+npm verbose exit 0
+npm info ok
